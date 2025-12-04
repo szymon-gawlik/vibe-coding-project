@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taylor Swift - Fan Site</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">✨ Taylor Swift</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#albums">Albums</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Taylor Swift</h1>
+            <p>Singer, Songwriter & Cultural Icon</p>
+            <button class="cta-btn" onclick="scrollToSection('about')">Learn More</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Taylor</h2>
+            <div class="about-content">
+                <img src="https://via.placeholder.com/300x300?text=Taylor+Swift" alt="Taylor Swift" class="about-img">
+                <div class="about-text">
+                    <p>Taylor Alison Swift is an American singer-songwriter born on December 13, 1989, in Reading, Pennsylvania. She is one of the most influential and best-selling music artists of all time.</p>
+                    <p>With her unique storytelling and diverse musical genres, Taylor has captivated millions of fans worldwide. Her career spans from country music to pop, folklore, and alternative styles.</p>
+                    <p class="highlight">🎵 Grammy Awards: 12 wins | 📊 Records: Multiple Guinness World Records | 🌟 Albums: 10+ Studio Albums</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Albums Section -->
+    <section id="albums" class="albums">
+        <div class="container">
+            <h2>Notable Albums</h2>
+            <div class="albums-grid">
+                <div class="album-card">
+                    <div class="album-cover">1989</div>
+                    <h3>1989</h3>
+                    <p>2014 • Pop Album</p>
+                    <span class="year-badge">Best Album</span>
+                </div>
+                <div class="album-card">
+                    <div class="album-cover">folklore</div>
+                    <h3>Folklore</h3>
+                    <p>2020 • Alternative</p>
+                    <span class="year-badge">Grammy Winner</span>
+                </div>
+                <div class="album-card">
+                    <div class="album-cover">evermore</div>
+                    <h3>Evermore</h3>
+                    <p>2020 • Alternative</p>
+                    <span class="year-badge">Sister Album</span>
+                </div>
+                <div class="album-card">
+                    <div class="album-cover">midnights</div>
+                    <h3>Midnights</h3>
+                    <p>2022 • Pop</p>
+                    <span class="year-badge">Chart Topper</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="expandImage(this)">
+                    <img src="https://via.placeholder.com/250x250?text=Performance+1" alt="Performance">
+                </div>
+                <div class="gallery-item" onclick="expandImage(this)">
+                    <img src="https://via.placeholder.com/250x250?text=Performance+2" alt="Performance">
+                </div>
+                <div class="gallery-item" onclick="expandImage(this)">
+                    <img src="https://via.placeholder.com/250x250?text=Performance+3" alt="Performance">
+                </div>
+                <div class="gallery-item" onclick="expandImage(this)">
+                    <img src="https://via.placeholder.com/250x250?text=Performance+4" alt="Performance">
+                </div>
+                <div class="gallery-item" onclick="expandImage(this)">
+                    <img src="https://via.placeholder.com/250x250?text=Performance+5" alt="Performance">
+                </div>
+                <div class="gallery-item" onclick="expandImage(this)">
+                    <img src="https://via.placeholder.com/250x250?text=Performance+6" alt="Performance">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            <div id="form-message" class="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Taylor Swift Fan Site. All rights reserved. ✨</p>
+            <div class="social-links">
+                <a href="#" title="Twitter">𝕏</a>
+                <a href="#" title="Instagram">📷</a>
+                <a href="#" title="TikTok">🎬</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal" onclick="closeModal(event)">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="expandedImg" alt="">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
